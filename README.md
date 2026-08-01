@@ -9,12 +9,12 @@ Diretor de Tecnologia e Growth — Cejurnorte Concursos · Belém, PA
 **Grafo** — plataforma SaaS multi-tenant de educação com IA: RAG + grafo de conhecimento, orquestração multi-LLM (Claude, Gemini). Em produção.
 https://github.com/lucasepifaniolopes/grafo
 
-**Fluxa** — CRM e automação de marketing: WhatsApp, e-mail, lead scoring, landing pages. Motor de envio próprio (tracking, bounce, entregabilidade). Em produção.
+**Fluxa** — suíte de CRM e automação de marketing multicanal: atendimento WhatsApp multi-tenant (inbox + agentes de IA treináveis + broadcast), e-mail com motor de envio próprio (tracking, bounce, entregabilidade), lead scoring e landing pages. Em produção — 500 mil+ e-mails e ~497 mil mensagens de WhatsApp processadas.
 https://github.com/lucasepifaniolopes/fluxa
 
 ## Stack
 
-Node.js · JavaScript / React · PostgreSQL + pgvector · Redis · Docker · multi-LLM (Anthropic, Google)
+TypeScript · Node.js / NestJS · React / Next.js · PostgreSQL + pgvector · Redis + BullMQ · Docker · Evolution API (WhatsApp) · multi-LLM (Anthropic, Google)
 
 ## Sobre os repositórios
 
